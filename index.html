@@ -3,25 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tidewell Apps Dev</title>
-<style>
-  body { margin: 0; background: #F6F5F0; color: #15171F; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
-  h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.2; }
-  h2 { margin: 40px 0 8px; font-size: 22px; }
-  a { color: #15171F; text-underline-offset: 3px; }
-  p { margin: 0 0 14px; }
-</style>
+<title>Tidewell Apps: small apps that keep your data yours</title>
+<meta name="description" content="Tidewell Apps makes Voce, Tabsum and Linger: phone apps with no account and no sign-up, built so that what you read, split and save stays yours.">
+<meta name="theme-color" content="#F6F5F0">
+<meta property="og:title" content="Tidewell Apps">
+<meta property="og:description" content="Small apps that keep your data yours: Voce, Tabsum and Linger.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tidewellappsdev.github.io/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Tidewell Apps, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#15171F"/><path d="M14 27c6 0 6-5 12-5s6 5 12 5 6-5 12-5" fill="none" stroke="#F6F5F0" stroke-width="5" stroke-linecap="round"/><path d="M14 42c6 0 6-5 12-5s6 5 12 5 6-5 12-5" fill="none" stroke="#FFC61A" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>Tidewell Apps</span>
+    </a>
+    <nav aria-label="Apps">
+      <a href="#voce">Voce</a>
+      <a href="#tabsum">Tabsum</a>
+      <a href="#linger">Linger</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <h1>Tidewell Apps Dev</h1>
-  <p>We make small apps that keep your data on your own phone.</p>
-  <h2>Voce</h2>
-  <p>Reads your PDFs, books and articles aloud, with a voice that runs on your phone.</p>
-  <p><a href="voce/privacy/">Voce privacy policy</a></p>
-  <h2>Contact</h2>
-  <p><a href="mailto:tidewellappsdev@gmail.com">tidewellappsdev@gmail.com</a></p>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Tidewell Apps</p>
+    <h1>Small apps that keep your data <mark>yours</mark>.</h1>
+    <p class="lede">We make phone apps that do one thing well. None of them asks you to make an account, and what you read, split and save is not ours to look at.</p>
+
+    <div class="tiles">
+      <a class="tile" href="#voce">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#15171F"/><g transform="translate(512 512) scale(.86) translate(-512 -520)"><rect x="152" y="450" width="720" height="170" rx="44" fill="#FFC61A"/><path d="M312 300L512 740L712 300" fill="none" stroke="#F6F5F0" stroke-width="120" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+        <div><b>Voce</b><span>Reads your PDFs, books and articles aloud</span></div>
+      </a>
+      <a class="tile" href="#tabsum">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#14532D"/><g transform="translate(512 512) scale(.8) translate(-512 -512)"><path d="M248 239H596V783a16 16 0 0 1-16 16H444a16 16 0 0 1-16-16V407H248a16 16 0 0 1-16-16V255a16 16 0 0 1 16-16Z" fill="#fff"/><path d="M628 239H776a16 16 0 0 1 16 16V391a16 16 0 0 1-16 16H628Z" fill="#8FD9A8"/></g></svg>
+        <div><b>Tabsum</b><span>Splits the bill by what everyone had</span></div>
+      </a>
+      <a class="tile" href="#linger">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#1B1E2B"/><path fill="#FFC61A" d="M344 232H396a44 44 0 0 1 44 44V652H696a44 44 0 0 1 44 44V748a44 44 0 0 1-44 44H344a44 44 0 0 1-44-44V276a44 44 0 0 1 44-44Z"/><circle cx="632" cy="500" r="88" fill="#F4F5F8"/></svg>
+        <div><b>Linger</b><span>Saves what you find, so you find it again</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="app voce" id="voce">
+  <div class="wrap">
+    <div class="copy">
+      <div class="lockup">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#15171F"/><g transform="translate(512 512) scale(.86) translate(-512 -520)"><rect x="152" y="450" width="720" height="170" rx="44" fill="#FFC61A"/><path d="M312 300L512 740L712 300" fill="none" stroke="#F6F5F0" stroke-width="120" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+        Voce
+      </div>
+      <h2>Listen to <mark>anything you can read</mark>.</h2>
+      <p class="lede">Add a PDF, a book, a Word file or a web article and press play. A natural voice reads it aloud while you walk, cook, commute or rest your eyes.</p>
+      <ul class="points">
+        <li><b>The voice runs on your phone.</b> It works offline, and your documents never leave it.</li>
+        <li><b>Ten natural voices, 26 languages.</b> At the speed you like, from 0.8× to 2×.</li>
+        <li><b>Follow along or look away.</b> The sentence being spoken is highlighted, and Voce remembers your place.</li>
+        <li><b>Free every day, one price for more.</b> 20 minutes of the natural voice a day. No subscription, no ads.</li>
+      </ul>
+      <p class="links"><a href="voce/privacy/">Voce privacy policy</a></p>
+    </div>
+    <div class="phones">
+      <div class="phone"><img src="assets/img/voce-reader.webp" width="540" height="1145" alt="Voce reading Pride and Prejudice aloud, with the spoken sentence highlighted in yellow and the player controls below."></div>
+      <div class="phone"><img src="assets/img/voce-library.webp" width="540" height="1145" loading="lazy" alt="The Voce library with a book, a web article, a PDF, a Word file and a text."></div>
+    </div>
+  </div>
+</section>
+
+<section class="app tabsum flip" id="tabsum">
+  <div class="wrap">
+    <div class="copy">
+      <div class="lockup">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#14532D"/><g transform="translate(512 512) scale(.8) translate(-512 -512)"><path d="M248 239H596V783a16 16 0 0 1-16 16H444a16 16 0 0 1-16-16V407H248a16 16 0 0 1-16-16V255a16 16 0 0 1 16-16Z" fill="#fff"/><path d="M628 239H776a16 16 0 0 1 16 16V391a16 16 0 0 1-16 16H628Z" fill="#8FD9A8"/></g></svg>
+        Tabsum
+      </div>
+      <h2>Pay only for <em>what you had</em>.</h2>
+      <p class="lede">Out for dinner with friends? One person takes a photo of the bill and shares a link. Everyone taps their own items, and Tabsum works out who owes what.</p>
+      <div class="split" aria-hidden="true">
+        <div><small>Items</small><b>34.67</b></div>
+        <div><small>Tax and tip</small><b>9.32</b></div>
+        <div class="sum"><small>You owe</small><b>$43.99</b></div>
+      </div>
+      <ul class="points">
+        <li><b>No math at the table.</b> Tax, tip and discounts are divided by what each person had, and the amounts always add up to the exact total.</li>
+        <li><b>Shared dishes are shared.</b> A plate three people tap is split between those three.</li>
+        <li><b>See who has paid.</b> Friends tap "I've paid" and you confirm it.</li>
+        <li><b>Bills we can't read.</b> No account. Bills are encrypted on your phone before they are shared, and the photo of your receipt never leaves it.</li>
+      </ul>
+      <p class="links"><a href="https://tabsum.tidewellapps.workers.dev/support">Tabsum help</a></p>
+    </div>
+    <div class="phones">
+      <div class="phone"><img src="assets/img/tabsum-pick.webp" width="540" height="1145" loading="lazy" alt="Tabsum's pick screen: a restaurant bill where each person ticks the items they had and sees their total so far."></div>
+      <div class="phone"><img src="assets/img/tabsum-owe.webp" width="540" height="1145" loading="lazy" alt="Tabsum showing that you owe Ben $43.99, with buttons to pay with an app you already use."></div>
+    </div>
+  </div>
+</section>
+
+<section class="app linger" id="linger">
+  <div class="wrap">
+    <div class="copy">
+      <div class="lockup">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#262A3B"/><path fill="#FFC61A" d="M344 232H396a44 44 0 0 1 44 44V652H696a44 44 0 0 1 44 44V748a44 44 0 0 1-44 44H344a44 44 0 0 1-44-44V276a44 44 0 0 1 44-44Z"/><circle cx="632" cy="500" r="88" fill="#F4F5F8"/></svg>
+        Linger
+      </div>
+      <h2>Save it now. <em>Find it later.</em></h2>
+      <p class="lede">A recipe in a reel, a cafe in a video, a book someone recommends. Share it to Linger from the app you are in, and it is there when you want it.</p>
+      <div class="chips" aria-hidden="true"><span>All</span><span>Links</span><span>Places</span><span>Recipes</span><span>Books</span><span>Images</span></div>
+      <ul class="points">
+        <li><b>Nothing to type.</b> Linger keeps the title and the picture. Recipes keep their ingredients, places their address, books their author.</li>
+        <li><b>Find it again.</b> Search everything you saved, including the text in your photos and screenshots.</li>
+        <li><b>Come back to it.</b> Lists, reminders, and saves that suit the moment, such as places for the weekend.</li>
+        <li><b>Yours, and private.</b> No account and no Linger server. Your saves stay on your phone, and tags are worked out there too.</li>
+      </ul>
+    </div>
+    <div class="phones">
+      <div class="phone"><img src="assets/img/linger-home.webp" width="540" height="1145" loading="lazy" alt="Linger's home screen: saved recipes, places, books and videos in one list, with suggestions for the weekend on top."></div>
+      <div class="phone"><img src="assets/img/linger-recipe.webp" width="540" height="1145" loading="lazy" alt="A saved recipe in Linger with its picture, a button to open the original post, and a note on why it was saved."></div>
+    </div>
+  </div>
+</section>
+
+<section class="principles">
+  <div class="wrap">
+    <p class="eyebrow">How we build</p>
+    <h2>The same four rules in every app.</h2>
+    <div class="grid">
+      <div>
+        <h3>No account</h3>
+        <p>Nobody signs up or logs in. You open the app and use it.</p>
+      </div>
+      <div>
+        <h3>Your phone first</h3>
+        <p>Documents, saves and receipt photos stay on your phone. The voice in Voce and the tags in Linger are worked out there, not on a server.</p>
+      </div>
+      <div>
+        <h3>Unreadable when it has to travel</h3>
+        <p>A bill you share in Tabsum is encrypted on your phone first, so our server passes it on without being able to read it. Backups go to your own drive, not to us.</p>
+      </div>
+      <div>
+        <h3>Plain about ads and money</h3>
+        <p>Voce has no ads and one optional purchase. Tabsum and Linger are free and show a small ad from Google that is never personalised, and nothing you split or save is used for it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>Questions, or something not working?</h2>
+        <p>Write to us. A person reads it.</p>
+      </div>
+      <a class="button" href="mailto:tidewellappsdev@gmail.com">tidewellappsdev@gmail.com</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Tidewell Apps</span>
+    <nav aria-label="Policies and help">
+      <a href="voce/privacy/">Voce privacy policy</a>
+      <a href="https://tabsum.tidewellapps.workers.dev/support">Tabsum help</a>
+      <a href="mailto:tidewellappsdev@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
 </body>
 </html>
